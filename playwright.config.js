@@ -7,6 +7,9 @@ module.exports = defineConfig({
   use: {
     baseURL: 'https://www.saucedemo.com',
     screenshot: 'only-on-failure',
+    launchOptions: {
+      slowMo: 1000,
+    },
   },
   projects: [
     {
